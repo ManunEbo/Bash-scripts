@@ -5,7 +5,7 @@
 <p>
 This project looks at various tasks that can be accomplished using bash scripting.<br>
 Most of the examples are taken from the course exercises of <a href="https://www.udemy.com/course/mastering-linux/">Mastering Linux: The Comprehensive Guide</a>.<br>
-The database backup script is one I use to backup my personal database.
+The database backup script, <a href="https://github.com/ManunEbo/Bash-scripts/blob/master/Scripts/db-backup-script.sh">db-backup-script.sh</a>, is one I use to backup my personal database.
 </p>
 
 <h3>Bash Scripts:</h3>
@@ -175,8 +175,8 @@ This script creates a function load_question<br>
 When invoked, load_question should load the trivia.json file,<br>
 determine how many questions are in it, and provide a random question<br>
 Example:<br>
+<strong>What did the first moving picture depict?</strong>
 <ul>
-What did the first moving picture depict?
 <li>
 	A galloping horse  (correct response)
 </li>
@@ -191,7 +191,7 @@ What did the first moving picture depict?
 </li>
 </ul>
 
-note need to install jq prior to running the script
+Note jq must be installed prior to running the script
 
 ```
 sudo apt-get update && sudo apt-get install jq
